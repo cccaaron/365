@@ -2,6 +2,7 @@
   <Add OfficeClientEdition="64" Channel="PerpetualVL2024" MigrateArch="TRUE">
     <Product ID="ProPlus2024Volume" PIDKEY="Y2W8T-NGB83-FGRDP-22R9R-W8J83">
       <Language ID="en-us" />
+      <Language ID="he-il" />
       <Language ID="MatchPreviousMSI" />
       <ExcludeApp ID="Lync" />
       <ExcludeApp ID="Publisher" />
